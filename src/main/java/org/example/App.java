@@ -15,6 +15,7 @@ public class App
     {
         ApplicationContext context = SpringApplication.run(App.class, args);
         Alien alien = context.getBean(Alien.class);
+        System.out.println(alien.getAge());
         alien.code();
     }
 }
